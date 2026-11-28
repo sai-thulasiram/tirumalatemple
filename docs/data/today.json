@@ -3,15 +3,15 @@
  "generated": "2026-11-28",
  "source": "TTD daily bulletins, news.tirumala.org",
  "latestBulletin": {
-  "date": "2026-11-26",
-  "pilgrims": 57756,
-  "tonsures": 21917,
-  "hundiCr": 4.3,
-  "situationDate": "2026-11-27",
-  "compartments": 31,
-  "queueNote": null,
-  "waitText": "12-14 h",
-  "waitHours": 14.0
+  "date": "2026-11-27",
+  "pilgrims": 63645,
+  "tonsures": 28029,
+  "hundiCr": 3.98,
+  "situationDate": "2026-11-28",
+  "compartments": null,
+  "queueNote": "Outside line at Silathoranam",
+  "waitText": "18-20 h",
+  "waitHours": 20.0
  },
  "freeQueueNote": "waitHours is for the free Sarva Darshan queue only; ₹300 and SSD ticket holders wait far less.",
  "tithiToday": "Chaturthi, Krishna paksha, Kartika masam",
@@ -84,7 +84,7 @@
   "Wednesday": 12.7,
   "Thursday": 13.9,
   "Friday": 17.5,
-  "Saturday": 16.6,
+  "Saturday": 16.7,
   "Sunday": 17.1
  }
 }
