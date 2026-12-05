@@ -3,12 +3,12 @@
  "generated": "2026-12-05",
  "source": "TTD daily bulletins, news.tirumala.org",
  "latestBulletin": {
-  "date": "2026-12-03",
-  "pilgrims": 65829,
-  "tonsures": 23457,
-  "hundiCr": 4.91,
-  "situationDate": "2026-12-04",
-  "compartments": 24,
+  "date": "2026-12-04",
+  "pilgrims": 55673,
+  "tonsures": 24331,
+  "hundiCr": 3.95,
+  "situationDate": "2026-12-05",
+  "compartments": 30,
   "queueNote": null,
   "waitText": "12 h",
   "waitHours": 12.0
@@ -84,7 +84,7 @@
   "Wednesday": 12.8,
   "Thursday": 13.9,
   "Friday": 17.4,
-  "Saturday": 16.8,
+  "Saturday": 16.7,
   "Sunday": 17.2
  }
 }
