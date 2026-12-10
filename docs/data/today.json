@@ -1,13 +1,13 @@
 {
  "site": "https://tirumalatemple.in/",
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "source": "TTD daily bulletins, news.tirumala.org",
  "latestBulletin": {
-  "date": "2026-12-08",
-  "pilgrims": 72701,
-  "tonsures": 25515,
-  "hundiCr": 5.08,
-  "situationDate": "2026-12-09",
+  "date": "2026-12-09",
+  "pilgrims": 75616,
+  "tonsures": 28644,
+  "hundiCr": 4.61,
+  "situationDate": "2026-12-10",
   "compartments": null,
   "queueNote": "Outside line at Silathoranam",
   "waitText": "18 h",
@@ -82,7 +82,7 @@
   "Monday": 13.1,
   "Tuesday": 12.9,
   "Wednesday": 12.9,
-  "Thursday": 13.9,
+  "Thursday": 14.0,
   "Friday": 17.4,
   "Saturday": 16.7,
   "Sunday": 17.3
