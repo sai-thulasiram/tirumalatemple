@@ -1,20 +1,20 @@
 {
  "site": "https://tirumalatemple.in/",
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "source": "TTD daily bulletins, news.tirumala.org",
  "latestBulletin": {
-  "date": "2026-12-12",
-  "pilgrims": 82868,
-  "tonsures": 37737,
-  "hundiCr": 4.24,
-  "situationDate": "2026-12-13",
+  "date": "2026-12-13",
+  "pilgrims": 78000,
+  "tonsures": 32882,
+  "hundiCr": 4.95,
+  "situationDate": "2026-12-14",
   "compartments": null,
   "queueNote": "Outside line at Silathoranam",
-  "waitText": "18-20 h",
-  "waitHours": 20.0
+  "waitText": "24 h",
+  "waitHours": 24.0
  },
  "freeQueueNote": "waitHours is for the free Sarva Darshan queue only; ₹300 and SSD ticket holders wait far less.",
- "tithiToday": "Chaturthi, Shukla paksha, Margashira masam",
+ "tithiToday": "Panchami, Shukla paksha, Margashira masam",
  "nextRelease300": {
   "forMonth": "2027-03",
   "date": "2026-12-24",
@@ -79,7 +79,7 @@
   }
  ],
  "weekdayAvgWaitHours": {
-  "Monday": 13.1,
+  "Monday": 13.3,
   "Tuesday": 12.9,
   "Wednesday": 12.9,
   "Thursday": 14.0,
