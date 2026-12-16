@@ -1,33 +1,26 @@
 {
  "site": "https://tirumalatemple.in/",
- "generated": "2026-12-14",
+ "generated": "2026-12-16",
  "source": "TTD daily bulletins, news.tirumala.org",
  "latestBulletin": {
-  "date": "2026-12-13",
-  "pilgrims": 78000,
-  "tonsures": 32882,
-  "hundiCr": 4.95,
-  "situationDate": "2026-12-14",
+  "date": "2026-12-14",
+  "pilgrims": 71869,
+  "tonsures": 34575,
+  "hundiCr": 4.26,
+  "situationDate": "2026-12-15",
   "compartments": null,
   "queueNote": "Outside line at Silathoranam",
-  "waitText": "24 h",
-  "waitHours": 24.0
+  "waitText": "18 h",
+  "waitHours": 18.0
  },
  "freeQueueNote": "waitHours is for the free Sarva Darshan queue only; ₹300 and SSD ticket holders wait far less.",
- "tithiToday": "Panchami, Shukla paksha, Margashira masam",
+ "tithiToday": "Saptami, Shukla paksha, Margashira masam",
  "nextRelease300": {
   "forMonth": "2027-03",
   "date": "2026-12-24",
   "timeIST": "10:00 AM"
  },
  "upcomingFestivals": [
-  {
-   "name": "Tiruchanur Padmavathi Ammavari Brahmotsavam",
-   "start": "2026-12-05",
-   "end": "2026-12-14",
-   "status": "confirmed",
-   "page": "https://tirumalatemple.in/festivals/tiruchanur-padmavathi-ammavari-brahmotsavam-2026/"
-  },
   {
    "name": "Vaikuntha Ekadasi and Vaikuntha Dwara darshan",
    "start": "2026-12-20",
@@ -79,8 +72,8 @@
   }
  ],
  "weekdayAvgWaitHours": {
-  "Monday": 13.3,
-  "Tuesday": 12.9,
+  "Monday": 13.4,
+  "Tuesday": 13.0,
   "Wednesday": 12.9,
   "Thursday": 14.0,
   "Friday": 17.5,
