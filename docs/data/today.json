@@ -1,6 +1,6 @@
 {
  "site": "https://tirumalatemple.in/",
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "source": "TTD daily bulletins, news.tirumala.org",
  "latestBulletin": {
   "date": "2026-12-15",
@@ -14,7 +14,7 @@
   "waitHours": 16.0
  },
  "freeQueueNote": "waitHours is for the free Sarva Darshan queue only; ₹300 and SSD ticket holders wait far less.",
- "tithiToday": "Saptami, Shukla paksha, Margashira masam",
+ "tithiToday": "Ashtami, Shukla paksha, Margashira masam",
  "nextRelease300": {
   "forMonth": "2027-03",
   "date": "2026-12-24",
@@ -74,7 +74,7 @@
  "weekdayAvgWaitHours": {
   "Monday": 13.4,
   "Tuesday": 13.0,
-  "Wednesday": 12.9,
+  "Wednesday": 13.0,
   "Thursday": 14.0,
   "Friday": 17.5,
   "Saturday": 16.9,
