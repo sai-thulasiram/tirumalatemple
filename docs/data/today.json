@@ -1,23 +1,23 @@
 {
  "site": "https://tirumalatemple.in/",
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "source": "TTD daily bulletins, news.tirumala.org",
  "latestBulletin": {
-  "date": "2026-12-23",
-  "pilgrims": 89195,
+  "date": "2026-12-24",
+  "pilgrims": 80390,
   "tonsures": 29030,
-  "hundiCr": 4.01,
-  "situationDate": "2026-12-24",
+  "hundiCr": 4.92,
+  "situationDate": "2026-12-25",
   "compartments": null,
-  "queueNote": "Outside line",
+  "queueNote": null,
   "waitText": null,
   "waitHours": null
  },
  "freeQueueNote": "waitHours is for the free Sarva Darshan queue only; ₹300 and SSD ticket holders wait far less.",
- "tithiToday": "Purnima, Shukla paksha, Margashira masam",
+ "tithiToday": "Dvitiya, Krishna paksha, Margashira masam",
  "nextRelease300": {
-  "forMonth": "2027-03",
-  "date": "2026-12-24",
+  "forMonth": "2027-04",
+  "date": "2027-01-24",
   "timeIST": "10:00 AM"
  },
  "upcomingFestivals": [
@@ -75,7 +75,7 @@
   "Monday": 13.5,
   "Tuesday": 13.1,
   "Wednesday": 13.1,
-  "Thursday": 14.1,
+  "Thursday": 13.9,
   "Friday": 17.4,
   "Saturday": 16.7,
   "Sunday": 17.5
