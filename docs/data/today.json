@@ -1,33 +1,26 @@
 {
  "site": "https://tirumalatemple.in/",
- "generated": "2027-01-01",
+ "generated": "2027-01-02",
  "source": "TTD daily bulletins, news.tirumala.org",
  "latestBulletin": {
-  "date": "2026-12-31",
-  "pilgrims": 63539,
-  "tonsures": 24602,
-  "hundiCr": 4.78,
-  "situationDate": "2027-01-01",
-  "compartments": null,
-  "queueNote": "Outside liner at Silathoranam",
-  "waitText": "12-18 h",
-  "waitHours": 18.0
+  "date": "2027-01-01",
+  "pilgrims": 68523,
+  "tonsures": 22041,
+  "hundiCr": 3.1,
+  "situationDate": "2027-01-02",
+  "compartments": 18,
+  "queueNote": null,
+  "waitText": "8 h",
+  "waitHours": 8.0
  },
  "freeQueueNote": "waitHours is for the free Sarva Darshan queue only; ₹300 and SSD ticket holders wait far less.",
- "tithiToday": "Navami, Krishna paksha, Margashira masam",
+ "tithiToday": "Dashami, Krishna paksha, Margashira masam",
  "nextRelease300": {
   "forMonth": "2027-04",
   "date": "2027-01-24",
   "timeIST": "10:00 AM"
  },
  "upcomingFestivals": [
-  {
-   "name": "New Year's Day",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "status": "confirmed",
-   "page": "https://tirumalatemple.in/festivals/new-year-s-day-2027/"
-  },
   {
    "name": "Bhogi, Sankranti, Kanuma",
    "start": "2027-01-13",
@@ -69,8 +62,8 @@
   "Tuesday": 13.2,
   "Wednesday": 13.1,
   "Thursday": 13.7,
-  "Friday": 17.2,
-  "Saturday": 17.0,
+  "Friday": 17.1,
+  "Saturday": 16.9,
   "Sunday": 17.6
  }
 }
